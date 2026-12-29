@@ -1,0 +1,121 @@
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Smiling through life, one vibe at a time 💛</title>
+
+  <!-- VIDEO POSTER DAN SOURCE -->
+  <meta
+    name="video-poster"
+    content="https://cdn.aceimg.com/RowhaeF1n.png"
+  >
+
+  <meta
+    name="video-source"
+    content="https://cdn.videy.co/gf18lx.mp4"
+  >
+
+  <!-- STYLE -->
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #000;
+      margin: 0;
+      padding: 20px 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+    }
+
+    .video-container {
+      width: 90%;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    video {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      background-color: #000;
+    }
+
+    #histats_counter {
+      margin-top: 15px;
+      text-align: center;
+    }
+  </style>
+
+  <!-- HISTATS ANALYTICS BARU -->
+  <script type="text/javascript">
+    var _Hasync = window._Hasync || [];
+
+    _Hasync.push([
+      'Histats.start',
+      '1,5054750,4,4,130,70,00011111'
+    ]);
+
+    _Hasync.push(['Histats.fasi', '1']);
+    _Hasync.push(['Histats.track_hits', '']);
+
+    (function() {
+      var hs = document.createElement('script');
+      hs.type = 'text/javascript';
+      hs.async = true;
+      hs.src = 'https://s10.histats.com/js15_as.js';
+
+      var firstScript =
+        document.getElementsByTagName('script')[0];
+
+      firstScript.parentNode.insertBefore(hs, firstScript);
+    })();
+  </script>
+
+</head>
+
+<body>
+
+  <!-- VIDEO PLAYER -->
+  <div class="video-container">
+
+    <video
+      controls
+      playsinline
+      preload="metadata"
+      poster="https://cdn.aceimg.com/RowhaeF1n.png">
+
+      <source
+        src="https://cdn.videy.co/gf18lx.mp4"
+        type="video/mp4">
+
+      Browser Anda tidak mendukung pemutar video.
+
+    </video>
+
+  </div>
+
+  <!-- HISTATS COUNTER -->
+  <div id="histats_counter"></div>
+
+  <!-- HISTATS NOSCRIPT -->
+  <noscript>
+    <a href="/" target="_blank" rel="noopener noreferrer">
+      <img
+        src="https://sstatic1.histats.com/0.gif?5054750&101"
+        alt="Histats counter">
+    </a>
+  </noscript>
+
+</body>
+</html>
+```
